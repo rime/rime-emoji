@@ -1,0 +1,14 @@
+[recipe]
+id = "customize"
+name = "繪文字候選補丁"
+description = "爲輸入方案啓用 OpenCC 繪文字候選提示"
+
+[install]
+source = ["emoji_suggestion.yaml"]
+assets = ["opencc/*"]
+
+[params]
+schema = { default = "luna_pinyin", description = "目標輸入方案標識" }
+
+[[steps]]
+patch = { config = "{schema}", key = "__include", value = "emoji_suggestion:/patch" }
