@@ -7,16 +7,18 @@
       "file": "emoji_word.txt"
     }
   },
-  "conversion_chain": [{
-    "dict": {
-      "type": "group",
-      "dicts": [{
+  "conversion_chain": [
+    {
+      "dict": {
         "type": "text",
         "file": "emoji_word.txt"
-      }, {
+      }
+    },
+    {
+      "dict": {
         "type": "text",
         "file": "emoji_category.txt"
-      }]
+      }
     }
-  }]
+  ]
 }
